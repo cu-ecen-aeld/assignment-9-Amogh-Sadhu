@@ -1,4 +1,4 @@
-AESDCHAR_VERSION = 1887d67696030b1972682c352c5f3855a60a7fe6
+AESDCHAR_VERSION = 5eb77c44273a12b2e60a1a2e576f372e3fdcd309
 AESDCHAR_SITE = git@github.com:cu-ecen-aeld/assignments-3-and-later-Amogh-Sadhu.git
 AESDCHAR_SITE_METHOD = git
 
